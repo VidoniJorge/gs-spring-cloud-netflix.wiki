@@ -2,22 +2,22 @@
 
 **Patrones**
 *  Microservice Gateway
-   * [Api Gateway](https://gitlab-art.globallogic.com.ar/service-integration/microservices/-/wikis/Patterns/API-Gateway)    
+   * [Api Gateway](https://github.com/VidoniJorge/gs-spring-cloud-netflix/wiki/API-Gateway)    
 *  External Configuration
-   *  [Server](https://gitlab-art.globallogic.com.ar/service-integration/microservices/-/wikis/Patterns/Spring-Cloud-Config-Server) 
-   *  [Client](https://gitlab-art.globallogic.com.ar/service-integration/microservices/-/wikis/Patterns/Config-Client)   
+   *  [Server](https://github.com/VidoniJorge/gs-spring-cloud-netflix/wiki/Spring-Cloud-Config-Server) 
+   *  [Client](https://github.com/VidoniJorge/gs-spring-cloud-netflix/wiki/Config-Client)   
 *  Circuit Breaker:
-   * [Hystrix](https://gitlab-art.globallogic.com.ar/service-integration/microservices/-/wikis/Patterns/Circuit-Breaker)
+   * [Hystrix](https://github.com/VidoniJorge/gs-spring-cloud-netflix/wiki/Circuit-Breaker)
 *  Service Discovery: 
-   *  [Server](https://gitlab-art.globallogic.com.ar/service-integration/microservices/-/wikis/Patterns/Service-Registry) 
-   *  [Client](https://gitlab-art.globallogic.com.ar/service-integration/microservices/-/wikis/Patterns/Discovery-Client)
+   *  [Server](https://github.com/VidoniJorge/gs-spring-cloud-netflix/wiki/Service-Registry) 
+   *  [Client](https://github.com/VidoniJorge/gs-spring-cloud-netflix/wiki/Discovery-Client)
 *  Secrets Management        
 *  Client Side Load Balancer (CSLB)
-   *   [Ribbon](https://gitlab-art.globallogic.com.ar/service-integration/microservices/-/wikis/Patterns/CSLB-with-Ribbon)
-   *   [Ribbon with eureka](https://gitlab-art.globallogic.com.ar/service-integration/microservices/-/wikis/Patterns/CSLB-with-Ribbon-and-Eureka)
+   *   [Ribbon](https://github.com/VidoniJorge/gs-spring-cloud-netflix/wiki/CSLB-with-Ribbon)
+   *   [Ribbon with eureka](https://github.com/VidoniJorge/gs-spring-cloud-netflix/wiki/CSLB-with-Ribbon-and-Eureka)
 *  Distributed Tracing       
 *  Microservice Comunication
-   *   [Feign](https://gitlab-art.globallogic.com.ar/service-integration/microservices/-/wikis/Patterns/Microservice-Comunication) 
+   *   [Feign](https://github.com/VidoniJorge/gs-spring-cloud-netflix/wiki/Microservice-Comunication) 
 
 **Próximamente**
 *  Saga Pattern              
